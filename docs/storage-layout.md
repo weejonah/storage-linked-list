@@ -38,3 +38,7 @@
 - Best case is O(1) when inserting at the head.
 - Worst case is O(n) when inserting at the tail.
 - `snapshot()` allocates an array of `_size` entries, so use it off-chain.
+
+## Off-chain walk
+
+Start at `head()` and call `next(current)` until the zero address appears. Stop after `size()` steps to guard against malformed data.
